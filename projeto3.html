@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação de Notas</title>
+    <!-- Liga o ficheiro CSS -->
+    <link rel="stylesheet" href="projeto3.css">
+</head>
+<body>
+
+    <div class="cartao">
+        <h1>Classificação do Teste</h1>
+        <p>Introduza a nota obtida (0 a 20):</p>
+        
+        <input type="number" id="inputNota" min="0" max="20" step="0.1" placeholder="Ex: 15">
+        <button onclick="avaliarNota()">Verificar Nota</button>
+        
+        <!-- Onde vai aparecer o resultado -->
+        <div id="resultado"></div>
+    </div>
+
+    <!-- Liga o ficheiro JavaScript -->
+    <script src="projeeto3.js"></script>
+</body>
+</html>
